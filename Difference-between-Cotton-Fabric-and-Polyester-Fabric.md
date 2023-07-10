@@ -1,0 +1,3 @@
+Polyester is a man-made, synthetic fiber, whereas cotton is a natural fiber. Polyester and cotton are two of the most crucial textile fibers across the world. Cotton is a natural fiber that has been around for thousands of years. [read more](https://texongo.wordpress.com/2022/08/19/difference-between-cotton-fabric-and-polyester-fabric/)
+
+![VISCOSE LINEN EXCEL FLEECE TERRY](https://texongo.com/cdn/shop/products/image_0450edd7-43aa-4588-80d3-9d3f610f9038_360x.jpg?v=1676461191)
