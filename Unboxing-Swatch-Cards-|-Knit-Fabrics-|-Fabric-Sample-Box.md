@@ -1,0 +1,2 @@
+With years of experience in the industry, our team of knitters, designers, and  [Knit fabric](https://rumble.com/v3tlvq2-unboxing-swatch-cards-knit-fabrics-fabric-sample-box.html) experts is dedicated to delivering exceptional results with every project we take on. We believe that every project is unique, which is why we take a personalized approach to every sample we create.
+![338138861_994947748153390_4317159701363225058_n](https://github.com/Texongo/cotton-fabrics/assets/138576550/2b4dff66-f736-4c77-99d3-7afea4b194dc)
